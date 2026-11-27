@@ -80,6 +80,7 @@ flowchart LR
    ```
    Sau khi khởi chạy, mở trình duyệt tại địa chỉ: `http://localhost:8501`.
 - **Trải nghiệm nhanh với tệp mẫu:** Tích chọn ô `🧪 Dùng tệp PCAP mẫu (demo_external.pcap)` trên thanh bên trái để kiểm thử ngay lập tức mà không cần tải tệp bên ngoài.
+- **Tài liệu hướng dẫn cài đặt & sử dụng chi tiết:** Xem tại [`docs/Huong_Dan_Cai_Dat_Va_Su_Dung_PCAP_Analyzer.pdf`](docs/Huong_Dan_Cai_Dat_Va_Su_Dung_PCAP_Analyzer.pdf) (bản Word: [`docs/Huong_Dan_Cai_Dat_Va_Su_Dung_PCAP_Analyzer.docx`](docs/Huong_Dan_Cai_Dat_Va_Su_Dung_PCAP_Analyzer.docx)).
 
 ---
 

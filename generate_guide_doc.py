@@ -240,7 +240,9 @@ def convert_docx_to_pdf(docx_path, pdf_path):
 
 if __name__ == '__main__':
     pcap_dir = os.path.dirname(os.path.abspath(__file__))
-    guide_docx = os.path.join(pcap_dir, 'Huong_Dan_Cai_Dat_Va_Su_Dung_PCAP_Analyzer.docx')
-    guide_pdf = os.path.join(pcap_dir, 'Huong_Dan_Cai_Dat_Va_Su_Dung_PCAP_Analyzer.pdf')
+    docs_dir = os.path.join(pcap_dir, 'docs')
+    os.makedirs(docs_dir, exist_ok=True)
+    guide_docx = os.path.join(docs_dir, 'Huong_Dan_Cai_Dat_Va_Su_Dung_PCAP_Analyzer.docx')
+    guide_pdf = os.path.join(docs_dir, 'Huong_Dan_Cai_Dat_Va_Su_Dung_PCAP_Analyzer.pdf')
     create_guide_docx(guide_docx)
     convert_docx_to_pdf(guide_docx, guide_pdf)
